@@ -1,4 +1,4 @@
-# Vercel Desktop (Chromium Edition — Unofficial)
+# Vercel Desktop (Unofficial)
 
 **Unofficial** Java desktop application that embeds the Vercel web dashboard using **JCEF (Chromium)**. You sign in using Vercel’s official login in the app; no credentials or tokens are read or stored by this app.
 
