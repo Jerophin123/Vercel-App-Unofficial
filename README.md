@@ -2,12 +2,13 @@
 
 **This is a desktop application — not a website.**
 
-Vercel App (Unofficial) is a **standalone desktop app** for Windows, macOS, and Linux. It runs on your computer like any other installed application (e.g. Slack, Discord, or VS Code). You do **not** use it in a web browser; you launch the app from your OS and work with the Vercel dashboard inside the app window.
+The Vercel website (dashboard) is **converted into a standalone desktop app** here. Vercel App (Unofficial) is that **standalone app** for Windows, macOS, and Linux — it runs on your computer like any other installed application (e.g. Slack, Discord, or VS Code). You do **not** use it in a web browser; you launch the app from your OS and work with the Vercel dashboard inside the app window.
 
 ---
 
 ## What this app is
 
+- The **Vercel website (dashboard) is converted into a standalone app** — you get the same experience as the web dashboard, but as a native desktop application.
 - **A desktop application** that you install and run on your PC or Mac.
 - Uses **JCEF (Chromium)** to show the Vercel dashboard inside the app window. You sign in with Vercel’s normal login inside the app; no credentials or tokens are read or stored by this app.
 - **Unofficial** — not made or endorsed by Vercel. Use at your own risk.
