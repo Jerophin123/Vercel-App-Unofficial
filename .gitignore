@@ -1,0 +1,11 @@
+/target/
+/jcef-bundle/
+*.class
+*.jar
+*.war
+*.log
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
